@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Glamour Paris — демонстрационная коллекция ухода за телом и руками.">
+  <title>Glamour Paris — Уход за телом и руками</title>
+  <link rel="icon" href="data:,">
+  <link rel="preload" href="assets/fonts/onest.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+  <script src="hero.mjs" type="module"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержимому</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#hero" aria-label="Glamour Paris — начало">GLAMOUR<span>PARIS</span></a>
+      <nav id="navigation" aria-label="Основная навигация">
+        <a href="#collection">Коллекция</a>
+        <a href="#manifest">О продукции</a>
+      </nav>
+      <div class="header-actions"><button type="button" class="icon search-open" aria-label="Поиск по коллекции"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.8"/><path d="m16 16 5 5"/></svg></button><button type="button" class="icon bag-open" aria-label="Открыть демосумку"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 8-1 13h18L20 8zM8 10V6a4 4 0 0 1 8 0v4"/></svg></button>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="navigation" type="button" aria-label="Меню"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg></button></div>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="gp-hero-ui">
+        <h1 id="hero-title" class="gp-hero-ui__title"><span class="gp-hero-ui__line">Уход, который</span><span class="gp-hero-ui__line">легко выбрать</span></h1>
+        <div class="gp-hero-ui__card">
+          <span class="gp-hero-ui__badge">NEW</span>
+          <p class="gp-hero-ui__copy">Гель для душа, молочко, масло и крем для рук — базовая коллекция для тела и рук.</p>
+          <div class="gp-hero-ui__product"><strong>Молочко для тела №02</strong><span>200 мл — 1090 ₽</span></div>
+          <a class="gp-hero-ui__cta" href="#product-02"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg><span>Посмотреть молочко</span></a>
+        </div>
+      </div>
+      <div class="hero-stage">
+        <img src="assets/backgrounds/hero-collection-satin-v2.png" width="1672" height="941" fetchpriority="high" alt="Четыре средства Glamour Paris над волной розовой ткани.">
+      </div>
+      <button type="button" class="motion-toggle" hidden aria-pressed="false" aria-label="Приостановить движение"><span aria-hidden="true">Ⅱ</span></button>
+    </section>
+
+    <section class="collection page-width" id="collection" aria-labelledby="collection-title">
+      <div class="collection-heading">
+        <h2 id="collection-title">Коллекция</h2>
+        <p>Четыре средства для ежедневного ухода<br>за телом и руками.</p>
+      </div>
+      <div class="product-grid">
+        <article class="product-card">
+          <a class="product-link" href="#product-01" aria-label="Открыть карточку №01: Гель для душа, 250 мл, 790 ₽">
+            <div class="product-shot"><img loading="lazy" src="assets/products/01-shower-gel-packshot.png" width="570" height="660" decoding="async" alt=""></div>
+            <div class="product-info">
+              <p class="product-number">Для душа</p>
+              <h3>Гель для душа <span>250&nbsp;мл</span></h3>
+              <div class="product-bottom"><span>790 ₽</span><span class="product-arrow" aria-hidden="true">↗</span></div>
+            </div>
+          </a>
+        </article>
+        <article class="product-card featured">
+          <a class="product-link" href="#product-02" aria-label="Открыть карточку №02: Молочко для тела, 200 мл, 1 090 ₽">
+            <div class="product-shot"><img loading="lazy" src="assets/products/02-body-lotion-packshot.png" width="570" height="660" decoding="async" alt=""></div>
+            <div class="product-info">
+              <p class="product-number">Для тела</p>
+              <h3>Молочко для тела <span>200&nbsp;мл</span></h3>
+              <div class="product-bottom"><span>1 090 ₽</span><span class="product-arrow" aria-hidden="true">↗</span></div>
+            </div>
+          </a>
+        </article>
+        <article class="product-card">
+          <a class="product-link" href="#product-03" aria-label="Открыть карточку №03: Масло для тела, 100 мл, 1 290 ₽">
+            <div class="product-shot"><img loading="lazy" src="assets/products/03-body-oil-packshot.png" width="570" height="660" decoding="async" alt=""></div>
+            <div class="product-info">
+              <p class="product-number">Для тела</p>
+              <h3>Масло для тела <span>100&nbsp;мл</span></h3>
+              <div class="product-bottom"><span>1 290 ₽</span><span class="product-arrow" aria-hidden="true">↗</span></div>
+            </div>
+          </a>
+        </article>
+        <article class="product-card">
+          <a class="product-link" href="#product-04" aria-label="Открыть карточку №04: Крем для рук, 50 мл, 590 ₽">
+            <div class="product-shot"><img loading="lazy" src="assets/products/04-hand-cream-packshot.png" width="570" height="660" decoding="async" alt=""></div>
+            <div class="product-info">
+              <p class="product-number">Для рук</p>
+              <h3>Крем для рук <span>50&nbsp;мл</span></h3>
+              <div class="product-bottom"><span>590 ₽</span><span class="product-arrow" aria-hidden="true">↗</span></div>
+            </div>
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <section class="philosophy page-width" aria-label="Философия ухода Glamour Paris">
+      <p class="manifest" id="manifest">Уход начинается с <strong class="manifest-accent">простых вещей</strong>: душ, молочко или масло для тела и крем для рук. Выбирайте текстуру, которая вам нравится, и оставляйте <strong class="manifest-accent">несколько минут для себя</strong>.</p>
+      <ol class="pillars" aria-label="О коллекции">
+        <li class="pillar">
+          <span class="pillar-number" aria-hidden="true">01</span>
+          <h2>Ухаживающие текстуры</h2>
+          <p>Гель для душа, молочко, масло и крем — разные форматы для разных моментов ухода.</p>
+        </li>
+        <li class="pillar">
+          <span class="pillar-number" aria-hidden="true">02</span>
+          <h2>Изысканные ароматы</h2>
+          <p>Ароматические композиции коллекции — отдельное направление разработки.</p>
+        </li>
+        <li class="pillar">
+          <span class="pillar-number" aria-hidden="true">03</span>
+          <h2>Эстетика в деталях</h2>
+          <p>Цвет и рельеф упаковки помогают различать средства коллекции.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="offer page-width" id="offer" aria-labelledby="offer-title">
+      <div class="offer-banner">
+        <button class="banner-toggle" type="button" hidden aria-label="Пауза анимации фона" aria-pressed="false">Ⅱ</button>
+        <div class="offer-copy">
+          <h2 id="offer-title">Красота, которая<br>становится уходом.</h2>
+          <p>Гель для душа, молочко, масло для тела и крем для рук — <span class="offer-highlight">четыре средства</span> для вашего ежедневного ухода.</p>
+          <a class="button primary" href="#collection"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 5H8a6 6 0 0 0 0 12h13m-4-4 4 4-4 4"/></svg> Открыть коллекцию</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="page-width footer-inner">
+      <div class="footer-top">
+        <p>Демонстрационный проект.<br>Продажи не осуществляются.</p>
+        <div class="footer-actions">
+          <nav aria-label="Навигация в подвале"><a href="#collection">Коллекция</a><a href="#manifest">О продукции</a><a href="#hero">Наверх ↑</a></nav>
+          <button type="button" class="footer-motion-toggle" aria-label="Пауза анимации логотипа" aria-controls="footer-wordmark" aria-pressed="false" title="Пауза анимации логотипа" hidden>
+            <span aria-hidden="true">Ⅱ</span>
+          </button>
+        </div>
+      </div>
+      <div class="footer-wordmark" id="footer-wordmark" role="img" aria-label="Glamour Paris">
+        <svg width="0" height="0" aria-hidden="true" focusable="false">
+          <defs><filter id="edge-spread" primitiveUnits="objectBoundingBox" x="-4%" width="108%">
+            <feGaussianBlur stdDeviation=".003 .008"/>
+          </filter></defs>
+        </svg>
+        <div class="marquee-layer goo" aria-hidden="true"><div class="marquee-track"><span>GLAMOUR PARIS</span><span>GLAMOUR PARIS</span><span>GLAMOUR PARIS</span><span>GLAMOUR PARIS</span><span>GLAMOUR PARIS</span></div></div>
+        <div class="marquee-layer clear" aria-hidden="true"><div class="marquee-track"><span>GLAMOUR PARIS</span><span>GLAMOUR PARIS</span><span>GLAMOUR PARIS</span><span>GLAMOUR PARIS</span><span>GLAMOUR PARIS</span></div></div>
+      </div>
+    </div>
+  </footer>
+
+  <dialog id="product-dialog" aria-labelledby="dialog-title" aria-describedby="dialog-status">
+    <div class="dialog-bar">
+      <span id="dialog-status">Демонстрационная карточка</span>
+      <button class="close-dialog" type="button" aria-label="Закрыть карточку" autofocus>Закрыть <span aria-hidden="true">×</span></button>
+    </div>
+    <div class="dialog-grid">
+      <div class="dialog-shot"><img id="dialog-image" width="570" height="660" alt=""></div>
+      <div class="dialog-copy">
+        <p id="dialog-number" class="product-number"></p>
+        <h2 id="dialog-title"></h2>
+        <p id="dialog-role"></p>
+        <div class="offer-facts"><span id="dialog-volume"></span><span id="dialog-price"></span></div>
+        <p class="demo-note">Упаковка предварительная. Цены и объёмы демонстрационные.</p>
+        <button class="button add-item" type="button">Добавить в демосумку</button>
+        <p class="bag-status" role="status"></p>
+        <button class="button return-collection" type="button">Вернуться к коллекции</button>
+      </div>
+    </div>
+  </dialog>
+  <dialog id="tools-dialog" aria-labelledby="tools-title">
+    <div class="dialog-bar"><h2 id="tools-title"></h2><button class="tools-close" type="button" aria-label="Закрыть">×</button></div>
+    <div class="tools-content">
+      <input type="search" aria-label="Название или номер продукта" placeholder="Название или номер" hidden>
+      <ul class="tools-list"></ul><p class="tools-note" role="status"></p>
+    </div>
+  </dialog>
+</body>
+</html>
